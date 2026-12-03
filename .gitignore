@@ -1,0 +1,8 @@
+node_modules/
+work/
+dist/
+.firebase/
+.pnpm-store/
+outputs/
+/ummah-connect.jsx
+*.tgz

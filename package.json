@@ -1,0 +1,1 @@
+{"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build && node scripts/create-worker.mjs"},"dependencies":{"@openai/sites-vite-plugin":"^0.2.0","@vitejs/plugin-react":"latest","firebase":"^12.18.0","lucide-react":"latest","react":"latest","react-dom":"latest","vite":"latest"},"devDependencies":{"firebase-tools":"^15.28.1"}}

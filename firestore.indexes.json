@@ -1,0 +1,11 @@
+{
+  "indexes": [
+    {"collectionGroup":"events","queryScope":"COLLECTION","fields":[{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"startAt","order":"ASCENDING"}]},
+    {"collectionGroup":"events","queryScope":"COLLECTION","fields":[{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"province","order":"ASCENDING"},{"fieldPath":"startAt","order":"ASCENDING"}]},
+    {"collectionGroup":"events","queryScope":"COLLECTION","fields":[{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"city","order":"ASCENDING"},{"fieldPath":"startAt","order":"ASCENDING"}]},
+    {"collectionGroup":"events","queryScope":"COLLECTION","fields":[{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"category","order":"ASCENDING"},{"fieldPath":"startAt","order":"ASCENDING"}]},
+    {"collectionGroup":"events","queryScope":"COLLECTION","fields":[{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"audience","order":"ASCENDING"},{"fieldPath":"startAt","order":"ASCENDING"}]},
+    {"collectionGroup":"events","queryScope":"COLLECTION","fields":[{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"format","order":"ASCENDING"},{"fieldPath":"startAt","order":"ASCENDING"}]}
+  ],
+  "fieldOverrides": []
+}
